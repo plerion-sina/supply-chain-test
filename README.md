@@ -1,7 +1,9 @@
 # supply-chain-test
 
-A test repository for the Plerion supply chain check. It declares a small,
-fixed set of npm dependencies so a campaign can be published against one of
-them and the resulting issue observed on the repository.
+A test repository for the Plerion supply chain check.
 
-Touched to trigger a rescan.
+The dependencies are invented names that exist in no registry. They are never
+installed: the scanner reads the lock file to build an SBOM, so a declared
+package appears in inventory without anything being fetched or run. Using
+invented names keeps test campaigns from ever asserting that a real package
+was compromised.

@@ -4,7 +4,7 @@
   "description": "Test repository for the Plerion supply chain check",
   "license": "MIT",
   "dependencies": {
-    "left-pad": "1.3.0",
-    "is-odd": "3.0.1"
+    "plerion-fixture-alpha": "1.0.0",
+    "plerion-fixture-beta": "2.1.0"
   }
 }
