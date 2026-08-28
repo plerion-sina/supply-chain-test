@@ -9,4 +9,5 @@ invented names keeps test campaigns from ever asserting that a real package
 was compromised.
 
 Re-run against a campaign that names two packages: one this branch adds, and
-one the default branch already had.
+one the default branch already had, with every service on the branch under
+test.
