@@ -7,3 +7,5 @@ installed: the scanner reads the lock file to build an SBOM, so a declared
 package appears in inventory without anything being fetched or run. Using
 invented names keeps test campaigns from ever asserting that a real package
 was compromised.
+
+Final run, campaigns republished after a service-config deploy retracted them.
