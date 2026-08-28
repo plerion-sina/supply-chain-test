@@ -5,7 +5,6 @@
   "license": "MIT",
   "dependencies": {
     "plerion-fixture-alpha": "1.0.0",
-    "plerion-fixture-beta": "2.1.0",
-    "plerion-fixture-gamma": "3.0.0"
+    "plerion-fixture-beta": "2.1.0"
   }
 }
