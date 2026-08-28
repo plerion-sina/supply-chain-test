@@ -8,5 +8,4 @@ package appears in inventory without anything being fetched or run. Using
 invented names keeps test campaigns from ever asserting that a real package
 was compromised.
 
-Final run: a campaign naming one package the default branch already has and
-one this change adds, with the review follow-ups in.
+Final run, campaigns republished after a service-config deploy retracted them.
