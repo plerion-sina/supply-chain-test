@@ -8,4 +8,5 @@ package appears in inventory without anything being fetched or run. Using
 invented names keeps test campaigns from ever asserting that a real package
 was compromised.
 
-Re-run with blocking enabled.
+Re-run against a campaign that names two packages: one this branch adds, and
+one the default branch already had.
